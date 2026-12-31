@@ -4,7 +4,7 @@ Code, data dictionary, and online data supplement for:
 
 **Adverse childhood experiences are associated with attenuated lower body microvascular function in emerging adults: a preliminary secondary analysis.** Culver MN, Stute NL, Jeong S, Sanchez SO, Bunsawat K, Jenkins NDM, Robinson AT. [Journal; add citation and DOI on acceptance.]
 
-Cross-sectional secondary analysis of the habitual-sleep visit of the Sleep and Vascular Health Study (SAVHS; ClinicalTrials.gov NCT05918744; Auburn University IRB 23-172), testing whether adverse childhood experiences (ACEs) are associated with leg blood flow responses to passive leg movement (PLM) in healthy emerging adults aged 18 to 25 years. The analysis plan is registered on the Open Science Framework ([OSF URL]).
+Cross-sectional secondary analysis of the habitual-sleep visit of the Sleep and Vascular Health Study (SAVHS; ClinicalTrials.gov NCT05918744; Auburn University IRB 23-172), testing whether adverse childhood experiences (ACEs) are associated with leg blood flow responses to passive leg movement (PLM) in healthy emerging adults aged 18 to 25 years. The analysis plan is registered on the Open Science Framework (https://osf.io/7d6es).
 
 ## Repository contents
 
