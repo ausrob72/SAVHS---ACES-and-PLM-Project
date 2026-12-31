@@ -1,0 +1,530 @@
+Analytic n = 33 
+
+  0 1-3  4+ 
+ 10  18   5 
+
+Female   Male 
+    18     15 
+
+==== Continuous ACE analyses ====
+     analysis              exposure      outcome  n spearman_rho spearman_p
+1  continuous ACE_conventional_0to9 LBF_baseline 33       0.0256    0.88773
+2  continuous ACE_conventional_0to9      LBF_max 33      -0.2420    0.17479
+3  continuous ACE_conventional_0to9    LBF_dpeak 33      -0.3738    0.03214
+4  continuous ACE_conventional_0to9    LBF_AUC60 33      -0.4580    0.00736
+5  continuous ACE_conventional_0to9    LBF_AUC30 33      -0.5084    0.00252
+6  continuous       ACE_total_0to14 LBF_baseline 33       0.0836    0.64367
+7  continuous       ACE_total_0to14      LBF_max 33      -0.1484    0.40968
+8  continuous       ACE_total_0to14    LBF_dpeak 33      -0.2940    0.09678
+9  continuous       ACE_total_0to14    LBF_AUC60 33      -0.3322    0.05891
+10 continuous       ACE_total_0to14    LBF_AUC30 33      -0.4438    0.00968
+   beta_per_ACE_sexadj CI95_low CI95_high p_sexadj partial_spearman_rho
+1                 6.55    -20.7   33.8308   0.6275               0.0376
+2               -41.79   -109.6   26.0026   0.2178              -0.1922
+3               -48.34    -97.6    0.8655   0.0539              -0.3207
+4               -33.77    -61.7   -5.8149   0.0196              -0.4147
+5               -22.39    -39.6   -5.1828   0.0125              -0.4761
+6                 6.21    -15.8   28.2651   0.5694               0.0867
+7               -31.16    -86.3   23.9462   0.2573              -0.1386
+8               -37.37    -77.4    2.7019   0.0665              -0.2972
+9               -23.32    -46.6   -0.0643   0.0494              -0.3397
+10              -17.63    -31.6   -3.6107   0.0154              -0.4485
+   partial_spearman_p
+1             0.83826
+2             0.29182
+3             0.07353
+4             0.01829
+5             0.00588
+6             0.63709
+7             0.44951
+8             0.09851
+9             0.05713
+10            0.01003
+
+==== ACE group analyses (0 / 1-3 / 4+) ====
+       outcome mean_0 mean_1to3 mean_4plus  KW_H    KW_p epsilon_sq
+1 LBF_baseline    277       293      249.9 0.273 0.87227    0.00854
+2      LBF_max    812       740      490.6 4.119 0.12754    0.12871
+3    LBF_dpeak    535       447      240.7 5.783 0.05550    0.18071
+4    LBF_AUC60    255       149       62.1 8.145 0.01703    0.25455
+5    LBF_AUC30    169       107       46.6 9.325 0.00944    0.29140
+  MW_p_0vs4plus hedges_g_4plus_vs_0 g_CI95_low g_CI95_high ANCOVA_F ANCOVA_p
+1      0.678655              -0.288      -1.37     0.79004    0.272   0.7639
+2      0.075258              -1.157      -2.31    -0.00678    2.052   0.1468
+3      0.012654              -1.392      -2.58    -0.20861    2.848   0.0742
+4      0.007992              -1.502      -2.70    -0.30155    3.180   0.0564
+5      0.000666              -1.552      -2.76    -0.34313    3.869   0.0324
+  EMM_0 EMM_1to3 EMM_4plus SE_0 SE_1to3 SE_4plus p_4plus_vs_0_sexadj
+1   279      291     249.4 37.2    27.1     50.6              0.6439
+2   778      756     498.1 89.2    65.0    121.3              0.0746
+3   499      465     248.6 65.6    47.8     89.3              0.0323
+4   230      162      67.6 38.0    27.7     51.7              0.0178
+5   159      113      49.0 23.3    17.0     31.7              0.0096
+  p_1to3_vs_0_sexadj
+1              0.792
+2              0.848
+3              0.682
+4              0.167
+5              0.130
+
+Sex by group (Fisher exact p = 0.193 )
+     
+      Female Male
+  0        3    7
+  1-3     12    6
+  4+       3    2
+
+==== Tables 1 and 2 (P: Kruskal-Wallis; sex: Fisher exact) ====
+   variable                 n  summary           all                    
+1  female_male_n            33 n female / n male 18 / 15                
+2  age_y                    33 median [IQR]      23.0 [21.0, 24.0]      
+3  BMI                      33 mean (SD)         24.1 (2.9)             
+4  SES_childhood            33 median [IQR]      6.0 [5.0, 7.0]         
+5  SES_adulthood            33 mean (SD)         7.5 (1.9)              
+6  SES_lifetime             33 median [IQR]      14.0 [11.0, 16.0]      
+7  TST_h                    30 mean (SD)         6.1 (0.7)              
+8  sleep_efficiency_pct     30 median [IQR]      88.4 [84.2, 90.5]      
+9  sleep_midpoint_clock_h   30 mean (SD)         4.2 (1.3)              
+10 TST_SD_h                 30 mean (SD)         1.2 (0.3)              
+11 sleep_onset_SD_h         30 median [IQR]      1.0 [0.9, 1.5]         
+12 sleep_midpoint_SD_h      30 median [IQR]      0.9 [0.7, 1.2]         
+13 PSQI_global              33 median [IQR]      7.0 [5.0, 9.0]         
+14 ESS                      32 mean (SD)         7.4 (3.1)              
+15 energy_kcal              29 mean (SD)         2114.9 (659.7)         
+16 sodium_mg_per1000kcal    29 median [IQR]      1549.3 [1407.1, 2020.7]
+17 potassium_mg_per1000kcal 29 mean (SD)         1162.9 (280.2)         
+18 fiber_g_per1000kcal      29 median [IQR]      8.4 [5.5, 10.7]        
+19 fat_pct_kcal             29 mean (SD)         34.1 (6.8)             
+20 carb_pct_kcal            29 mean (SD)         46.9 (7.1)             
+21 protein_pct_kcal         29 mean (SD)         17.5 (3.9)             
+22 sfa_pct_kcal             29 mean (SD)         10.4 (2.4)             
+23 HEI2015_total            29 mean (SD)         50.5 (10.6)            
+24 SBP_mmHg                 33 mean (SD)         100.7 (9.9)            
+25 DBP_mmHg                 33 mean (SD)         60.6 (7.0)             
+26 glucose_mgdl             26 median [IQR]      83.5 [79.0, 88.0]      
+27 insulin_uUmL             26 median [IQR]      8.6 [6.2, 12.6]        
+28 HOMA_IR                  21 median [IQR]      1.9 [1.2, 2.8]         
+29 TC_mgdl                  26 mean (SD)         155.3 (27.9)           
+30 HDL_mgdl                 26 mean (SD)         47.2 (13.0)            
+31 LDL_mgdl                 21 mean (SD)         96.3 (24.6)            
+32 TG_mgdl                  22 median [IQR]      79.0 [53.8, 96.5]      
+33 femoral_diameter_cm      33 median [IQR]      0.8 [0.7, 0.8]         
+34 LBF_baseline             33 median [IQR]      258.6 [208.9, 335.6]   
+   ACE_0                   ACE_1to3                ACE_4plus              
+1  3 / 7                   12 / 6                  3 / 2                  
+2  23.0 [21.2, 24.0]       22.0 [21.0, 24.0]       24.0 [23.0, 24.0]      
+3  25.1 (2.5)              24.0 (3.0)              22.7 (3.5)             
+4  6.5 [5.2, 7.8]          7.0 [4.5, 7.0]          6.0 [5.0, 6.0]         
+5  8.0 (2.0)               7.7 (1.4)               5.6 (2.2)              
+6  14.5 [13.0, 16.8]       14.0 [11.2, 15.8]       12.0 [11.0, 13.0]      
+7  5.9 (0.8)               6.4 (0.6)               5.5 (0.9)              
+8  84.1 [80.6, 87.1]       89.2 [86.8, 90.6]       87.3 [81.2, 91.1]      
+9  4.1 (1.4)               3.9 (1.1)               5.4 (1.3)              
+10 1.1 (0.3)               1.2 (0.3)               1.3 (0.1)              
+11 1.0 [0.9, 1.5]          0.9 [0.9, 1.5]          1.2 [0.9, 1.5]         
+12 1.0 [0.7, 1.1]          0.8 [0.7, 1.2]          1.0 [0.9, 1.2]         
+13 5.5 [5.0, 6.8]          7.0 [5.2, 9.0]          7.0 [7.0, 9.0]         
+14 6.6 (3.7)               7.7 (2.9)               7.8 (3.0)              
+15 2266.2 (623.7)          2104.9 (617.6)          1905.0 (913.5)         
+16 1898.8 [1508.0, 2119.8] 1688.1 [1403.3, 1927.1] 1407.1 [1359.4, 1457.5]
+17 1071.5 (312.8)          1226.1 (287.5)          1106.7 (178.6)         
+18 6.5 [5.3, 9.4]          9.3 [7.2, 10.6]         5.3 [5.2, 10.7]        
+19 31.2 (7.8)              36.2 (6.2)              32.0 (5.4)             
+20 46.3 (8.1)              46.3 (7.0)              49.9 (6.2)             
+21 20.3 (5.4)              16.2 (3.0)              17.1 (1.7)             
+22 10.0 (3.2)              10.6 (2.2)              10.4 (1.8)             
+23 48.8 (12.5)             52.3 (10.7)             47.6 (7.6)             
+24 104.9 (9.1)             98.5 (10.1)             100.4 (9.8)            
+25 61.4 (5.6)              59.4 (7.3)              63.6 (8.8)             
+26 80.0 [77.8, 97.0]       84.0 [80.0, 88.0]       85.0 [79.0, 86.0]      
+27 12.7 [8.8, 14.4]        8.5 [5.8, 9.6]          7.3 [6.7, 13.7]        
+28 2.8 [1.5, 4.0]          1.9 [1.2, 2.1]          1.4 [1.3, 2.8]         
+29 154.2 (34.4)            150.9 (24.5)            173.0 (24.5)           
+30 44.0 (16.6)             49.5 (10.8)             45.5 (14.2)            
+31 94.6 (26.8)             91.3 (20.1)             112.0 (31.0)           
+32 82.0 [79.0, 99.5]       66.0 [49.0, 94.0]       75.0 [67.2, 83.5]      
+33 0.8 [0.7, 0.8]          0.7 [0.7, 0.8]          0.7 [0.7, 0.8]         
+34 277.0 [207.5, 327.3]    261.6 [212.2, 360.4]    239.0 [236.5, 255.3]   
+   p          epsilon_sq 
+1  0.19265703          NA
+2  0.63067170 0.028810615
+3  0.28629513 0.078170754
+4  0.43551639 0.051951428
+5  0.09892145 0.144589322
+6  0.17701762 0.108219126
+7  0.12924210 0.141108130
+8  0.17716633 0.119356293
+9  0.17783435 0.119096745
+10 0.45850170 0.053778708
+11 0.81015369 0.014519401
+12 0.68012864 0.026584368
+13 0.12903972 0.127977188
+14 0.44624080 0.052057842
+15 0.31165388 0.083275862
+16 0.08692823 0.174476601
+17 0.61125480 0.035160099
+18 0.42061621 0.061859606
+19 0.28126773 0.090603448
+20 0.57974182 0.038940887
+21 0.09836682 0.165646552
+22 0.73294131 0.022192118
+23 0.54508674 0.043343596
+24 0.30402706 0.074414911
+25 0.34463107 0.066580050
+26 0.89658488 0.008732985
+27 0.36115160 0.081476597
+28 0.58329663 0.053905943
+29 0.28627719 0.100063579
+30 0.60415021 0.040314594
+31 0.47942146 0.073517520
+32 0.56187389 0.054902653
+33 0.69983641 0.022306792
+34 0.87226611 0.008541295
+
+==== Exploratory correlations ====
+                  covariate                  with  n      rho        p
+1                     age_y ACE_conventional_0to9 33  0.09940 0.582079
+2                       BMI ACE_conventional_0to9 33 -0.17999 0.316190
+3              SES_lifetime ACE_conventional_0to9 33 -0.24939 0.161624
+4                  SBP_mmHg ACE_conventional_0to9 33 -0.04220 0.815613
+5                  DBP_mmHg ACE_conventional_0to9 33  0.09810 0.587054
+6                   HOMA_IR ACE_conventional_0to9 21 -0.08565 0.712021
+7                   TC_mgdl ACE_conventional_0to9 26  0.06617 0.748078
+8                  LDL_mgdl ACE_conventional_0to9 21  0.11549 0.618115
+9     sodium_mg_per1000kcal ACE_conventional_0to9 29 -0.27110 0.154877
+10 potassium_mg_per1000kcal ACE_conventional_0to9 29  0.03956 0.838565
+11      fiber_g_per1000kcal ACE_conventional_0to9 29 -0.01461 0.940026
+12            HEI2015_total ACE_conventional_0to9 29  0.00454 0.981372
+13                    TST_h ACE_conventional_0to9 30  0.02648 0.889540
+14     sleep_efficiency_pct ACE_conventional_0to9 30  0.26044 0.164530
+15              PSQI_global ACE_conventional_0to9 33  0.47595 0.005116
+16                      ESS ACE_conventional_0to9 32  0.21122 0.245861
+17                    age_y             LBF_dpeak 33 -0.54529 0.001032
+18                      BMI             LBF_dpeak 33  0.17285 0.336081
+19             SES_lifetime             LBF_dpeak 33  0.36244 0.038187
+20                 SBP_mmHg             LBF_dpeak 33  0.25673 0.149240
+21                 DBP_mmHg             LBF_dpeak 33 -0.05975 0.741158
+22                  HOMA_IR             LBF_dpeak 21 -0.43247 0.050230
+23                  TC_mgdl             LBF_dpeak 26 -0.28567 0.157170
+24                 LDL_mgdl             LBF_dpeak 21 -0.16965 0.462238
+25    sodium_mg_per1000kcal             LBF_dpeak 29  0.60887 0.000457
+26 potassium_mg_per1000kcal             LBF_dpeak 29 -0.28227 0.137930
+27      fiber_g_per1000kcal             LBF_dpeak 29 -0.21034 0.273418
+28            HEI2015_total             LBF_dpeak 29 -0.46404 0.011223
+29                    TST_h             LBF_dpeak 30  0.04294 0.821758
+30     sleep_efficiency_pct             LBF_dpeak 30 -0.11769 0.535677
+31              PSQI_global             LBF_dpeak 33 -0.32360 0.066202
+32                      ESS             LBF_dpeak 32 -0.07908 0.667036
+33                    age_y             LBF_AUC60 33 -0.36025 0.039454
+34                      BMI             LBF_AUC60 33  0.26563 0.135154
+35             SES_lifetime             LBF_AUC60 33  0.29925 0.090683
+36                 SBP_mmHg             LBF_AUC60 33  0.35952 0.039887
+37                 DBP_mmHg             LBF_AUC60 33  0.12671 0.482279
+38                  HOMA_IR             LBF_AUC60 21 -0.11558 0.617837
+39                  TC_mgdl             LBF_AUC60 26 -0.24495 0.227788
+40                 LDL_mgdl             LBF_AUC60 21 -0.15210 0.510436
+41    sodium_mg_per1000kcal             LBF_AUC60 29  0.39655 0.033191
+42 potassium_mg_per1000kcal             LBF_AUC60 29 -0.29852 0.115722
+43      fiber_g_per1000kcal             LBF_AUC60 29 -0.06256 0.747149
+44            HEI2015_total             LBF_AUC60 29 -0.28621 0.132282
+45                    TST_h             LBF_AUC60 30 -0.01802 0.924701
+46     sleep_efficiency_pct             LBF_AUC60 30 -0.14839 0.433885
+47              PSQI_global             LBF_AUC60 33 -0.34914 0.046430
+48                      ESS             LBF_AUC60 32 -0.25936 0.151730
+49                    age_y             LBF_AUC30 33 -0.48954 0.003834
+50                      BMI             LBF_AUC30 33  0.17569 0.328073
+51             SES_lifetime             LBF_AUC30 33  0.38535 0.026784
+52                 SBP_mmHg             LBF_AUC30 33  0.23182 0.194238
+53                 DBP_mmHg             LBF_AUC30 33 -0.04837 0.789223
+54                  HOMA_IR             LBF_AUC30 21 -0.16364 0.478474
+55                  TC_mgdl             LBF_AUC30 26 -0.24085 0.235923
+56                 LDL_mgdl             LBF_AUC30 21 -0.18135 0.431458
+57    sodium_mg_per1000kcal             LBF_AUC30 29  0.50246 0.005474
+58 potassium_mg_per1000kcal             LBF_AUC30 29 -0.28867 0.128839
+59      fiber_g_per1000kcal             LBF_AUC30 29 -0.10049 0.603983
+60            HEI2015_total             LBF_AUC30 29 -0.33990 0.071223
+61                    TST_h             LBF_AUC30 30 -0.04605 0.809057
+62     sleep_efficiency_pct             LBF_AUC30 30 -0.18131 0.337624
+63              PSQI_global             LBF_AUC30 33 -0.33739 0.054838
+64                      ESS             LBF_AUC30 32 -0.19355 0.288504
+
+==== Sensitivity analyses (conventional ACEs) ====
+                 outcome  n    rho       p
+1    LBF_dpeak_rulebased 33 -0.305 0.08421
+2    LBF_AUC60_rulebased 33 -0.395 0.02283
+3    LBF_AUC30_rulebased 33 -0.358 0.04091
+4              LVC_dpeak 18 -0.299 0.22838
+5              LVC_AUC60 18 -0.436 0.07068
+6              LVC_AUC30 18 -0.407 0.09326
+7 LBF_dpeak_with_outlier 34 -0.410 0.01602
+8 LBF_AUC60_with_outlier 34 -0.491 0.00318
+9 LBF_AUC30_with_outlier 34 -0.537 0.00107
+
+==== Regression diagnostics, HC3 robust P, Holm-adjusted P (4 LBF outcomes) ====
+       outcome shapiro_resid_p max_cooks_d  p_OLS   p_HC3
+1 LBF_baseline          0.0275       0.203 0.6275 0.61398
+2      LBF_max          0.2652       0.175 0.2178 0.21607
+3    LBF_dpeak          0.4062       0.205 0.0539 0.05685
+4    LBF_AUC60          0.3960       0.228 0.0196 0.02117
+5    LBF_AUC30          0.1075       0.240 0.0125 0.00937
+  holm_p_unadjusted_spearman holm_p_sexadj
+1                     0.8877        0.6275
+2                     0.3496        0.4355
+3                     0.0964        0.1617
+4                     0.0294        0.0782
+5                         NA            NA
+
+==== Sex-stratified Spearman (conventional ACEs) ====
+      sex      outcome  n    rho      p
+1  Female LBF_baseline 18  0.108 0.6693
+2  Female      LBF_max 18 -0.156 0.5369
+3  Female    LBF_dpeak 18 -0.324 0.1890
+4  Female    LBF_AUC60 18 -0.356 0.1468
+5  Female    LBF_AUC30 18 -0.347 0.1587
+6    Male LBF_baseline 15 -0.106 0.7071
+7    Male      LBF_max 15 -0.271 0.3295
+8    Male    LBF_dpeak 15 -0.303 0.2728
+9    Male    LBF_AUC60 15 -0.382 0.1598
+10   Male    LBF_AUC30 15 -0.545 0.0357
+
+==== Exploratory: outcome ~ ACE + sex + age ====
+       outcome beta_per_ACE CI95_low CI95_high      p
+1 LBF_baseline         6.95    -21.0     34.87 0.6145
+2      LBF_max       -34.55    -99.3     30.19 0.2841
+3    LBF_dpeak       -41.50    -86.0      2.96 0.0662
+4    LBF_AUC60       -31.67    -59.4     -3.97 0.0265
+5    LBF_AUC30       -20.66    -37.2     -4.09 0.0163
+
+==== Exploratory: outcome ~ ACE + sex + lifetime SES (SES-adjusted) ====
+       outcome beta_per_ACE CI95_low CI95_high      p
+1 LBF_baseline         7.15    -22.1     36.42 0.6210
+2      LBF_max       -29.39   -100.6     41.82 0.4055
+3    LBF_dpeak       -36.54    -87.4     14.32 0.1525
+4    LBF_AUC60       -31.31    -61.2     -1.45 0.0405
+5    LBF_AUC30       -19.26    -37.3     -1.18 0.0376
+
+==== Time course (first rows; full table saved) ====
+  ACE_group time_s  n     mean        SD      SEM
+1         0     -5 10 276.6511  93.09379 29.43884
+2         0      1 10 706.8040 253.25850 80.08737
+3         0      2 10 716.9047 259.55029 82.07701
+4         0      3 10 736.9946 272.14326 86.05925
+5         0      4 10 750.1854 278.55038 88.08537
+6         0      5 10 761.0175 281.41029 88.98975
+
+==== Group effect sizes ====
+       outcome  KW_H    KW_p epsilon_sq ANCOVA_p MW_p_0vs4plus
+1 LBF_baseline 0.273 0.87227    0.00854   0.7639      0.678655
+2      LBF_max 4.119 0.12754    0.12871   0.1468      0.075258
+3    LBF_dpeak 5.783 0.05550    0.18071   0.0742      0.012654
+4    LBF_AUC60 8.145 0.01703    0.25455   0.0564      0.007992
+5    LBF_AUC30 9.325 0.00944    0.29140   0.0324      0.000666
+  hedges_g_4plus_vs_0 g_CI95_low g_CI95_high
+1              -0.288      -1.37     0.79004
+2              -1.157      -2.31    -0.00678
+3              -1.392      -2.58    -0.20861
+4              -1.502      -2.70    -0.30155
+5              -1.552      -2.76    -0.34313
+
+==== Supplemental Table S1: ACEs vs Table 1 variables (Spearman) ====
+                   variable  n conv_rho conv_CI95_low conv_CI95_high  conv_p
+1                     age_y 33  0.09940        -0.253          0.429 0.58208
+2                       BMI 33 -0.17999        -0.495          0.177 0.31619
+3             SES_childhood 33 -0.15200        -0.472          0.204 0.39843
+4             SES_adulthood 33 -0.26138        -0.559          0.096 0.14176
+5              SES_lifetime 33 -0.24939        -0.550          0.108 0.16162
+6                     TST_h 30  0.02648        -0.337          0.383 0.88954
+7      sleep_efficiency_pct 30  0.26044        -0.116          0.572 0.16453
+8    sleep_midpoint_clock_h 30  0.22597        -0.151          0.545 0.22986
+9                  TST_SD_h 30  0.25656        -0.120          0.569 0.17114
+10         sleep_onset_SD_h 30  0.00776        -0.354          0.367 0.96753
+11      sleep_midpoint_SD_h 30  0.15453        -0.220          0.489 0.41488
+12              PSQI_global 33  0.47595         0.139          0.714 0.00512
+13                      ESS 32  0.21122        -0.152          0.524 0.24586
+14              energy_kcal 29 -0.18519        -0.519          0.198 0.33618
+15    sodium_mg_per1000kcal 29 -0.27110        -0.585          0.113 0.15488
+16 potassium_mg_per1000kcal 29  0.03956        -0.332          0.400 0.83857
+17      fiber_g_per1000kcal 29 -0.01461        -0.379          0.354 0.94003
+18             fat_pct_kcal 29  0.14412        -0.237          0.487 0.45575
+19            carb_pct_kcal 29  0.00403        -0.363          0.370 0.98344
+20         protein_pct_kcal 29 -0.23003        -0.554          0.154 0.22996
+21             sfa_pct_kcal 29  0.20635        -0.177          0.535 0.28284
+22            HEI2015_total 29  0.00454        -0.363          0.370 0.98137
+   total_rho total_CI95_low total_CI95_high total_p
+1    0.06376        -0.2861          0.3987  0.7245
+2   -0.17657        -0.4923          0.1802  0.3256
+3   -0.26177        -0.5594          0.0956  0.1411
+4   -0.21972        -0.5266          0.1379  0.2192
+5   -0.29755        -0.5866          0.0588  0.0926
+6    0.09815        -0.2726          0.4435  0.6059
+7    0.17370        -0.2017          0.5046  0.3586
+8    0.17918        -0.1965          0.5090  0.3434
+9    0.22027        -0.1565          0.5411  0.2422
+10  -0.08948        -0.4363          0.2805  0.6382
+11   0.07647        -0.2923          0.4255  0.6880
+12   0.33858        -0.0155          0.6172  0.0539
+13   0.10735        -0.2517          0.4404  0.5587
+14  -0.06752        -0.4239          0.3070  0.7278
+15  -0.21089        -0.5390          0.1728  0.2722
+16   0.03225        -0.3383          0.3942  0.8681
+17  -0.07433        -0.4296          0.3008  0.7016
+18  -0.00454        -0.3704          0.3626  0.9814
+19   0.12824        -0.2515          0.4738  0.5073
+20  -0.12824        -0.4738          0.2515  0.5073
+21   0.08970        -0.2869          0.4423  0.6436
+22   0.04712        -0.3252          0.4068  0.8082
+
+==== Supplemental Table S2: ACEs vs Table 2 variables (Spearman) ====
+              variable  n conv_rho conv_CI95_low conv_CI95_high conv_p
+1             SBP_mmHg 33 -0.04220        -0.380          0.306  0.816
+2             DBP_mmHg 33  0.09810        -0.255          0.428  0.587
+3         glucose_mgdl 26 -0.00648        -0.393          0.382  0.975
+4         insulin_uUmL 26 -0.13489        -0.498          0.268  0.511
+5              HOMA_IR 21 -0.08565        -0.500          0.360  0.712
+6              TC_mgdl 26  0.06617        -0.330          0.443  0.748
+7             HDL_mgdl 26  0.10567        -0.295          0.475  0.607
+8             LDL_mgdl 21  0.11549        -0.334          0.522  0.618
+9              TG_mgdl 22 -0.20980        -0.583          0.237  0.349
+10 femoral_diameter_cm 33 -0.01845        -0.360          0.327  0.919
+11        LBF_baseline 33  0.02556        -0.321          0.366  0.888
+   total_rho total_CI95_low total_CI95_high total_p
+1     0.0139         -0.331           0.356   0.939
+2     0.1390         -0.216           0.462   0.440
+3    -0.1210         -0.487           0.281   0.556
+4    -0.1839         -0.536           0.222   0.369
+5    -0.1402         -0.541           0.312   0.544
+6     0.0369         -0.356           0.418   0.858
+7     0.0867         -0.312           0.459   0.674
+8     0.1042         -0.344           0.514   0.653
+9    -0.3105         -0.654           0.138   0.160
+10    0.0579         -0.291           0.394   0.749
+11    0.0836         -0.268           0.416   0.644
+
+==== Supplemental Table S3: continuous models (Figure 1), conventional and total ACEs ====
+               exposure      outcome  n     rho rho_CI95_low rho_CI95_high
+1 ACE_conventional_0to9 LBF_baseline 33  0.0256       -0.321        0.3657
+2 ACE_conventional_0to9      LBF_max 33 -0.2420       -0.544        0.1156
+3 ACE_conventional_0to9    LBF_dpeak 33 -0.3738       -0.643       -0.0227
+4 ACE_conventional_0to9    LBF_AUC60 33 -0.4580       -0.702       -0.1181
+5       ACE_total_0to14 LBF_baseline 33  0.0836       -0.268        0.4155
+6       ACE_total_0to14      LBF_max 33 -0.1484       -0.469        0.2072
+7       ACE_total_0to14    LBF_dpeak 33 -0.2940       -0.584        0.0625
+8       ACE_total_0to14    LBF_AUC60 33 -0.3322       -0.612        0.0223
+    rho_p partial_rho_sex partial_rho_p beta_ACE beta_ACE_CI95_low
+1 0.88773          0.0376        0.8383     6.55             -20.7
+2 0.17479         -0.1922        0.2918   -41.79            -109.6
+3 0.03214         -0.3207        0.0735   -48.34             -97.6
+4 0.00736         -0.4147        0.0183   -33.77             -61.7
+5 0.64367          0.0867        0.6371     6.21             -15.8
+6 0.40968         -0.1386        0.4495   -31.16             -86.3
+7 0.09678         -0.2972        0.0985   -37.37             -77.4
+8 0.05891         -0.3397        0.0571   -23.32             -46.6
+  beta_ACE_CI95_high beta_ACE_p beta_female beta_female_CI95_low
+1            33.8308     0.6275        8.26                -72.6
+2            26.0026     0.2178     -130.97               -331.9
+3             0.8655     0.0539     -139.23               -285.1
+4            -5.8149     0.0196     -107.58               -190.4
+5            28.2651     0.5694       11.46                -68.1
+6            23.9462     0.2573     -151.52               -350.4
+7             2.7019     0.0665     -162.99               -307.6
+8            -0.0643     0.0494     -124.20               -208.1
+  beta_female_CI95_high beta_female_p intercept     R2  adj_R2 p_HC3_ACE
+1                 89.12       0.83618       266 0.0108 -0.0551    0.6140
+2                 69.97       0.19318       862 0.1186  0.0599    0.2161
+3                  6.62       0.06063       596 0.2388  0.1881    0.0569
+4                -24.71       0.01268       281 0.3446  0.3009    0.0212
+5                 91.05       0.77063       261 0.0138 -0.0520    0.5157
+6                 47.34       0.13016       877 0.1115  0.0523    0.2204
+7                -18.38       0.02847       616 0.2298  0.1785    0.0600
+8                -40.29       0.00509       289 0.3083  0.2622    0.0515
+
+Total ACE groups (0 / 1-3 / 4+):
+
+  0 1-3  4+ 
+  5  20   8 
+
+==== Supplemental Table S4: group analyses (Figure 2), conventional and total ACE groups ====
+               exposure      outcome n_0 n_1to3 n_4plus mean_0  SD_0 mean_1to3
+1 ACE_conventional_0to9 LBF_baseline  10     18       5    277  93.1       293
+2 ACE_conventional_0to9      LBF_max  10     18       5    812 279.3       740
+3 ACE_conventional_0to9    LBF_dpeak  10     18       5    535 216.5       447
+4 ACE_conventional_0to9    LBF_AUC60  10     18       5    255 136.9       149
+5       ACE_total_0to14 LBF_baseline   5     20       8    234  67.8       297
+6       ACE_total_0to14      LBF_max   5     20       8    657 158.7       799
+7       ACE_total_0to14    LBF_dpeak   5     20       8    424 118.1       502
+8       ACE_total_0to14    LBF_AUC60   5     20       8    202  67.7       194
+  SD_1to3 mean_4plus SD_4plus   KW_p epsilon_sq ANCOVA_p hedges_g_4plus_vs_0
+1     126      249.9     72.3 0.8723    0.00854   0.7639              -0.288
+2     285      490.6    214.5 0.1275    0.12871   0.1468              -1.157
+3     216      240.7    152.4 0.0555    0.18071   0.0742              -1.392
+4     127       62.1     71.9 0.0170    0.25455   0.0564              -1.502
+5     123      271.2     88.0 0.4930    0.04420   0.5245               0.431
+6     316      576.1    212.3 0.1748    0.10902   0.0867              -0.388
+7     240      304.9    177.4 0.1127    0.13645   0.0400              -0.697
+8     146       82.3    119.1 0.0836    0.15507   0.0467              -1.074
+  g_CI95_low g_CI95_high MW_p_0vs4plus p_4plus_vs_0_sexadj
+1     -1.367     0.79004       0.67865              0.6439
+2     -2.308    -0.00678       0.07526              0.0746
+3     -2.576    -0.20861       0.01265              0.0323
+4     -2.703    -0.30155       0.00799              0.0178
+5     -0.699     1.56036       0.52370              0.5643
+6     -1.515     0.73961       0.83294              0.6805
+7     -1.846     0.45221       0.22222              0.3754
+8     -2.266     0.11678       0.06527              0.1159
+
+==== Supplemental Table S5: sensitivity analyses (conventional ACEs) ====
+       outcome primary_rho primary_p holm_p_unadjusted primary_beta_sexadj
+1 LBF_baseline      0.0256   0.88773            0.8877                6.55
+2      LBF_max     -0.2420   0.17479            0.3496              -41.79
+3    LBF_dpeak     -0.3738   0.03214            0.0964              -48.34
+4    LBF_AUC60     -0.4580   0.00736            0.0294              -33.77
+  primary_p_sexadj holm_p_sexadj p_HC3_sexadj rulebased_rho rulebased_p
+1           0.6275        0.6275       0.6140        0.1592      0.3763
+2           0.2178        0.4355       0.2161       -0.0882      0.6256
+3           0.0539        0.1617       0.0569       -0.3051      0.0842
+4           0.0196        0.0782       0.0212       -0.3952      0.0228
+  outlier_rho outlier_p female_rho female_p male_rho male_p
+1     -0.0118   0.94725      0.108    0.669   -0.106  0.707
+2     -0.2874   0.09927     -0.156    0.537   -0.271  0.329
+3     -0.4100   0.01602     -0.324    0.189   -0.303  0.273
+4     -0.4911   0.00318     -0.356    0.147   -0.382  0.160
+
+LVC subset by ACE group:
+
+  0 1-3  4+ 
+  7  10   1 
+
+==== Supplemental Figure S1: conventional ACEs vs LVC (Spearman, beat-to-beat subset) ====
+            outcome  n      rho CI95_low CI95_high      p beta_ACE_sexadj
+2.5 %  LVC_baseline 18  0.00109   -0.466    0.4677 0.9966          0.0484
+2.5 %1      LVC_max 18 -0.26622   -0.657    0.2375 0.2856         -0.7045
+2.5 %2    LVC_dpeak 18 -0.29882   -0.678    0.2060 0.2284         -0.7529
+2.5 %3    LVC_AUC30 18 -0.40749   -0.744    0.0938 0.0933         -0.2484
+2.5 %4    LVC_AUC60 18 -0.43574   -0.760    0.0625 0.0707         -0.3820
+       beta_CI95_low beta_CI95_high beta_p
+2.5 %         -0.311         0.4077 0.7779
+2.5 %1        -1.729         0.3202 0.1635
+2.5 %2        -1.535         0.0292 0.0581
+2.5 %3        -0.555         0.0576 0.1041
+2.5 %4        -0.919         0.1546 0.1500
+
+==== Rule-based trial exclusion: trial-to-trial CV before and after (Supplemental Table S5 legend) ====
+       outcome  n n_three_trials cv_all_mean cv_all_median n_cv_all_over20
+1 LBF_baseline 33             30        18.4          11.9               9
+2      LBF_max 33             30        30.2          28.0              24
+3    LBF_dpeak 33             30        49.5          50.1              28
+4    LBF_AUC60 33             30        90.9          55.8              31
+  n_trial_dropped cv_rule_mean cv_rule_median n_cv_rule_over20
+1               8         10.7           8.16                2
+2              23         14.7          13.02                7
+3              27         22.5          16.72               14
+4              27         40.6          21.49               17
+
+==== Figure 1: unadjusted least-squares fits (Y = slope * ACE + intercept) ====
+       outcome  slope intercept      R2      p
+1 LBF_baseline   7.02       270 0.00937 0.5920
+2      LBF_max -49.25       803 0.06655 0.1472
+3    LBF_dpeak -56.27       533 0.14241 0.0304
+4    LBF_AUC60 -39.90       232 0.19099 0.0110
+
+Done. R version 4.3.3 (2024-02-29) 

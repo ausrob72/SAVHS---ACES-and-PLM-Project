@@ -1,0 +1,86 @@
+file,variable,description,n_primary_sample
+savhs_aces_plm_deidentified.csv,participant,Randomly assigned participant code (P01 to P35); not linked to study ID,33
+savhs_aces_plm_deidentified.csv,include_primary,1 = in primary analytic sample (n = 33); 0 = excluded,33
+savhs_aces_plm_deidentified.csv,exclusion_reason,Reason for exclusion from primary analysis (blank for included participants),n/a
+savhs_aces_plm_deidentified.csv,sex,Self-reported sex,33
+savhs_aces_plm_deidentified.csv,sex_female,"1 = female, 0 = male",33
+savhs_aces_plm_deidentified.csv,age_y,Age (years),33
+savhs_aces_plm_deidentified.csv,BMI,Body mass index (kg/m2),33
+savhs_aces_plm_deidentified.csv,SBP_mmHg,"Seated systolic BP at screening (mmHg): first of 5 readings discarded; mean of the three closest of readings 2 to 5 (smallest systolic range, ties by diastolic)",33
+savhs_aces_plm_deidentified.csv,DBP_mmHg,"Seated diastolic BP at screening (mmHg), same readings as systolic",33
+savhs_aces_plm_deidentified.csv,BP_readings_used,Which screening readings (from readings 2 to 5) were averaged for SBP_mmHg and DBP_mmHg,33
+savhs_aces_plm_deidentified.csv,SES_childhood,"Childhood SES index (4 items, each 0 to 2; range 0 to 8; higher = higher SES) (Wolf et al. 2020)",33
+savhs_aces_plm_deidentified.csv,SES_adulthood,"Adulthood SES index (6 items, each 0 to 2; range 0 to 12)",33
+savhs_aces_plm_deidentified.csv,SES_lifetime,Lifetime SES = childhood + adulthood (range 0 to 20),33
+savhs_aces_plm_deidentified.csv,ACE_conventional_0to9,"Philadelphia ACE survey, conventional ACE categories endorsed (0-9); primary exposure",33
+savhs_aces_plm_deidentified.csv,ACE_total_0to14,Conventional plus expanded (community) ACE categories endorsed (0-14),33
+savhs_aces_plm_deidentified.csv,ACE_group,"Conventional ACE group: 0, 1-3, 4+",33
+savhs_aces_plm_deidentified.csv,femoral_diameter_cm,Common femoral artery diameter (cm): mean of baseline readings after excluding readings >15% from the median (transcription errors),33
+savhs_aces_plm_deidentified.csv,PLM_valid_trials,Number of valid PLM trials (of 3),33
+savhs_aces_plm_deidentified.csv,LBF_baseline,"Leg blood flow at baseline (mL/min), mean of all valid trials",33
+savhs_aces_plm_deidentified.csv,LBF_max,"Peak LBF (mL/min, 3 s centered rolling mean), all-trial mean",33
+savhs_aces_plm_deidentified.csv,LBF_dpeak,"Peak minus baseline LBF (mL/min), all-trial mean",33
+savhs_aces_plm_deidentified.csv,LBF_AUC60,"LBF area above baseline over 60 s of movement (mL), all-trial mean",33
+savhs_aces_plm_deidentified.csv,LBF_AUC30,"LBF area above baseline over first 30 s (mL), all-trial mean",33
+savhs_aces_plm_deidentified.csv,time_to_peak_s,Time from movement onset to peak (s),33
+savhs_aces_plm_deidentified.csv,LBF_baseline_rulebased,Sensitivity: rule-based trial drop (trial removed if CV >20% and removal lowers CV),33
+savhs_aces_plm_deidentified.csv,LBF_max_rulebased,Sensitivity (rule-based),33
+savhs_aces_plm_deidentified.csv,LBF_dpeak_rulebased,Sensitivity (rule-based),33
+savhs_aces_plm_deidentified.csv,LBF_AUC60_rulebased,Sensitivity (rule-based),33
+savhs_aces_plm_deidentified.csv,LBF_AUC30_rulebased,Sensitivity (rule-based),33
+savhs_aces_plm_deidentified.csv,glucose_mgdl,"Fasting glucose (mg/dL), Set 1 data, habitual visit",26
+savhs_aces_plm_deidentified.csv,insulin_uUmL,Fasting insulin (uU/mL),26
+savhs_aces_plm_deidentified.csv,HOMA_IR,HOMA-IR = glucose (mg/dL) x insulin (uU/mL) / 405,21
+savhs_aces_plm_deidentified.csv,TG_mgdl,"Triglycerides (mg/dL), Cholestech LDX; blank if below detection",22
+savhs_aces_plm_deidentified.csv,TG_below_45_LOD,TRUE = TG reported as <45 mg/dL (below detection),26
+savhs_aces_plm_deidentified.csv,HDL_mgdl,HDL cholesterol (mg/dL),26
+savhs_aces_plm_deidentified.csv,nonHDL_mgdl,"Non-HDL cholesterol (mg/dL), as reported by Cholestech",26
+savhs_aces_plm_deidentified.csv,LDL_mgdl,"Calculated LDL (mg/dL), as reported",21
+savhs_aces_plm_deidentified.csv,TC_mgdl,Total cholesterol = HDL + non-HDL cholesterol (mg/dL),26
+savhs_aces_plm_deidentified.csv,energy_kcal,3-day diet record mean energy (kcal/d),29
+savhs_aces_plm_deidentified.csv,sodium_mg,Sodium (mg/d),29
+savhs_aces_plm_deidentified.csv,potassium_mg,Potassium (mg/d),29
+savhs_aces_plm_deidentified.csv,fiber_g,Total dietary fiber (g/d),29
+savhs_aces_plm_deidentified.csv,fat_pct_kcal,% kcal from fat,29
+savhs_aces_plm_deidentified.csv,carb_pct_kcal,% kcal from carbohydrate,29
+savhs_aces_plm_deidentified.csv,protein_pct_kcal,% kcal from protein,29
+savhs_aces_plm_deidentified.csv,sfa_pct_kcal,% kcal from saturated fat,29
+savhs_aces_plm_deidentified.csv,HEI2015_total,Healthy Eating Index 2015 total score,29
+savhs_aces_plm_deidentified.csv,sodium_mg_per1000kcal,Sodium density (mg/1000 kcal). Used in Table 1,29
+savhs_aces_plm_deidentified.csv,potassium_mg_per1000kcal,Potassium density (mg/1000 kcal). Used in Table 1,29
+savhs_aces_plm_deidentified.csv,fiber_g_per1000kcal,Fiber density (g/1000 kcal). Used in Table 1,29
+savhs_aces_plm_deidentified.csv,actigraphy_valid_nights,"Valid main sleep intervals (<50% off-wrist, >=180 min, start 18:00-08:00). Summary set blank if <5 nights",31
+savhs_aces_plm_deidentified.csv,TST_h,"Actigraphy total sleep time (h), mean of valid nights",30
+savhs_aces_plm_deidentified.csv,sleep_efficiency_pct,Actigraphy sleep efficiency (%),30
+savhs_aces_plm_deidentified.csv,sleep_onset_clock_h,"Sleep onset (h after midnight; negative = before midnight), onset = interval start + onset latency",30
+savhs_aces_plm_deidentified.csv,sleep_midpoint_clock_h,Sleep midpoint (h after midnight),30
+savhs_aces_plm_deidentified.csv,TST_SD_h,Night-to-night SD of TST (h),30
+savhs_aces_plm_deidentified.csv,sleep_onset_SD_h,Night-to-night SD of sleep onset (h),30
+savhs_aces_plm_deidentified.csv,sleep_midpoint_SD_h,Night-to-night SD of midpoint (h),30
+savhs_aces_plm_deidentified.csv,actigraphy_excluded_nights,"Number of actigraphy intervals excluded (naps or fragments <180 min, starting outside 18:00 to 08:00, >=50% off-wrist, or no sleep time)",31
+savhs_aces_plm_deidentified.csv,PSQI_C1,"PSQI component 1, subjective sleep quality (0-3; Buysse 1989 scoring)",33
+savhs_aces_plm_deidentified.csv,PSQI_C2,"PSQI component 2, sleep latency (0-3)",33
+savhs_aces_plm_deidentified.csv,PSQI_C3,"PSQI component 3, sleep duration (0-3; exactly 7 h scores 1)",33
+savhs_aces_plm_deidentified.csv,PSQI_C4,"PSQI component 4, habitual sleep efficiency (0-3; hours in bed from bed and wake times)",33
+savhs_aces_plm_deidentified.csv,PSQI_C5,"PSQI component 5, sleep disturbances (0-3)",33
+savhs_aces_plm_deidentified.csv,PSQI_C6,"PSQI component 6, use of sleep medication (0-3)",33
+savhs_aces_plm_deidentified.csv,PSQI_C7,"PSQI component 7, daytime dysfunction (0-3)",33
+savhs_aces_plm_deidentified.csv,PSQI_global,"PSQI global score (0-21), sum of the seven components",33
+savhs_aces_plm_deidentified.csv,ESS,Epworth Sleepiness Scale (0-24),32
+savhs_aces_plm_deidentified.csv,LVC_n_trials,PLM trials with usable beat-to-beat pressure,18
+savhs_aces_plm_deidentified.csv,LVC_baseline,Leg vascular conductance baseline (mL/min/mmHg),18
+savhs_aces_plm_deidentified.csv,LVC_max,Peak LVC,18
+savhs_aces_plm_deidentified.csv,LVC_dpeak,Peak minus baseline LVC,18
+savhs_aces_plm_deidentified.csv,LVC_pct_change,"Percent change in LVC, baseline to peak (not analyzed in the manuscript)",18
+savhs_aces_plm_deidentified.csv,LVC_AUC30,LVC AUC 30 s,18
+savhs_aces_plm_deidentified.csv,LVC_AUC60,LVC AUC 60 s,18
+plm_timecourse_deidentified.csv,participant,Participant code (P01 to P35); matches savhs_aces_plm_deidentified.csv,
+plm_timecourse_deidentified.csv,time_s,Time relative to the start of passive leg movement (s): -5 = baseline (mean of five pre-movement segments); 1 to 60 = each second of movement,
+plm_timecourse_deidentified.csv,LBF_mL_min,"Leg blood flow (mL/min), 3 s centered moving average, mean of all valid trials, habitual-sleep visit",
+plm_trials_deidentified.csv,participant,Participant code (P01 to P35); matches savhs_aces_plm_deidentified.csv,
+plm_trials_deidentified.csv,trial,"Passive leg movement trial number (1 to 3, in order performed, about 5 min apart)",
+plm_trials_deidentified.csv,LBF_baseline,Baseline leg blood flow for that trial (mL/min); blank if the trial was invalid,
+plm_trials_deidentified.csv,LBF_max,Maximal leg blood flow for that trial (mL/min),
+plm_trials_deidentified.csv,LBF_dpeak,Peak minus baseline leg blood flow for that trial (mL/min),
+plm_trials_deidentified.csv,LBF_AUC60,Leg blood flow area under the curve above baseline over 60 s for that trial (mL),
+plm_trials_deidentified.csv,LBF_AUC30,Leg blood flow area under the curve above baseline over 30 s for that trial (mL; not reported in the manuscript),
