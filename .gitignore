@@ -1,0 +1,10 @@
+# De-identified participant data are shared on request only; never commit them
+data/*deidentified*.csv
+*_PRIVATE*
+*participant_key*
+# R and OS files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+~$*
